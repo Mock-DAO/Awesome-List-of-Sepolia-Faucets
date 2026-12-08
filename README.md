@@ -75,6 +75,10 @@ You need to attest your device to claim Sepolia ETH.
 
 Each github account can claim **0.02 Sepolia ETH** every day.
 
+### [faucets.dev Sepolia ETH Faucet](https://faucets.dev/faucet/sepolia)
+
+Claim **0.3 Sepolia ETH** every 24 hours with no account or social login required (Turnstile + 0.001 ETH Ethereum mainnet balance check).
+
 <br>
 
 ## Sepolia ETH Sellers
@@ -102,6 +106,12 @@ Here are several platforms that I use regularly. You can buy Sepolia ETH at grea
 **Price:** 1 Sepolia ETH / 1 USDT
 <br>
 **Payment method:** USDT (TRC20)
+
+### [faucets.dev](https://faucets.dev/faucet/sepolia)
+
+**Price:** $0.20 / Sepolia ETH ($2.00 order minimum; supports single-wallet and bulk delivery up to 1,000 addresses)
+<br>
+**Payment method:** EVM / Solana wallets or transfer/QR via Relay (no signup required)
 
 <br>
 
