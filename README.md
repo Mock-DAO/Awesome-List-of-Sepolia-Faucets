@@ -75,6 +75,10 @@ You need to attest your device to claim Sepolia ETH.
 
 Each github account can claim **0.02 Sepolia ETH** every day.
 
+### [SellPolia Sepolia ETH Faucet](https://sellpolia.com/faucet)
+
+Each Telegram account and wallet address can claim **0.025 Sepolia ETH** every 24 hours. No mainnet balance is needed. You can receive it on Sepolia or on one of 15 L2 testnets (Base Sepolia, OP Sepolia, Arbitrum Sepolia and more).
+
 <br>
 
 ## Sepolia ETH Sellers
